@@ -1,5 +1,3 @@
-
-https://github.com/user-attachments/assets/e70f3d63-9055-4f74-8445-77d4453290fc
 # 🎙️ Aanya AI – AI Voice Assistant SaaS Platform
 
 An AI-powered voice assistant SaaS platform that enables businesses to integrate intelligent, customizable voice assistants into their websites. Powered by Google's Gemini API and browser-based speech technologies, Aanya AI provides automated customer support, answers frequently asked questions, and delivers natural voice-based interactions.
